@@ -28,12 +28,12 @@
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/ftl-faster-than-light/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/warhammer-vermintide-2/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/monster-hunter-world/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/risk-of-rain-2/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/middle-earth-shadow-of-war/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/bioshock-2-remastered/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/the-witcher-enhanced-edition-directors-cut/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/cult-of-the-lamb/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/stellaris/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/deep-rock-galactic/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/this-war-of-mine/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/kingdom-come-deliverance/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/dark-souls-ii-scholar-of-the-first-sin/</loc><lastmod>2026-12-04</lastmod></url>
@@ -41,6 +41,7 @@
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/xcom-enemy-unknown/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/metro-exodus/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/metro-2033-redux/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/the-long-dark/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/mirrors-edge/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/hotline-miami/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/darkest-dungeon/</loc><lastmod>2026-12-04</lastmod></url>
@@ -164,7 +165,6 @@
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/resident-evil-3-2020/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/shadowrun-dragonfall-directors-cut/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/orcs-must-die-2/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/risk-of-rain/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/warhammer-end-times-vermintide/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/broforce/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/dmc-devil-may-cry/</loc><lastmod>2026-12-04</lastmod></url>
@@ -197,8 +197,8 @@
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/sunless-sea/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/middle-earth-shadow-of-mordor-game-of-the-year-edition/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/darksiders-ii-deathinitive-edition/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/mafia-ii-definitive-edition/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/payday-the-heist/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/mafia-ii-definitive-edition/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/broken-age/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/deaths-door/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/ultrakill/</loc><lastmod>2026-12-04</lastmod></url>
@@ -206,6 +206,7 @@
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/against-the-storm/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/octopath-traveler-ii/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/galactic-civilizations-ii-ultimate-edition/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/911-operator/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/the-alters/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/red-faction-armageddon/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/syberia/</loc><lastmod>2026-12-04</lastmod></url>
@@ -217,8 +218,8 @@
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/endless-legend/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/nuclear-throne/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/ashes-of-the-singularity-escalation/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/hitman-blood-money/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/killer-is-dead-nightmare-edition/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/hitman-blood-money/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/warhammer-40000-rogue-trader/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/shadowrun-hong-kong-extended-edition/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/shadows-of-doubt/</loc><lastmod>2026-12-04</lastmod></url>
@@ -227,7 +228,6 @@
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/tropico-3/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/serious-sam-3-bfe/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/vampyr/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/greedfall/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/the-walking-dead-season-two/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/darkwood/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/snake-pass/</loc><lastmod>2026-12-04</lastmod></url>
@@ -236,7 +236,6 @@
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/shadow-warrior-2/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/a-plague-tale-requiem/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/figment/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/untitled-goose-game/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/syberia-ii/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/x-com-ufo-defense/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/wildermyth/</loc><lastmod>2026-12-04</lastmod></url>
@@ -290,12 +289,10 @@
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/europa-universalis-iv/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/warhammer-40000-space-marine/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/night-in-the-woods/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/homeworld-remastered-collection/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/gone-home/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/the-invincible/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/battletech/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/hitman-2-silent-assassin/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/mafia/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/teleglitch-die-more-edition/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/rogue-legacy-2/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/monster-hunter-rise/</loc><lastmod>2026-12-04</lastmod></url>
@@ -303,4 +300,7 @@
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/warhammer-40000-darktide/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/warhammer-40000-space-marine-anniversary-edition/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://egesovuksu.github.io/game-hunter/oyun/dome-keeper/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/moon-hunters/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/strider-sutoraida-fei-long/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://egesovuksu.github.io/game-hunter/oyun/endless-space-definitive-edition/</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>

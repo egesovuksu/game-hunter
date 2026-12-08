@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İstek listem – Steam istek listendeki indirimler | Lootlog</title>
+<meta name="description" content="Steam profil linkini yapıştır: istek listendeki oyunlardan hangileri şu an indirimde, Türkiye&#x27;de en ucuz nerede ve kartından kaç TL çekilir.">
+<link rel="canonical" href="https://egesovuksu.github.io/game-hunter/istek-listem.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:site_name" content="Lootlog">
+<meta property="og:type" content="website">
+<meta property="og:title" content="İstek listem – Steam istek listendeki indirimler | Lootlog">
+<meta property="og:description" content="Steam profil linkini yapıştır: istek listendeki oyunlardan hangileri şu an indirimde, Türkiye&#x27;de en ucuz nerede ve kartından kaç TL çekilir.">
+<meta property="og:url" content="https://egesovuksu.github.io/game-hunter/istek-listem.html">
+<meta property="og:image" content="https://egesovuksu.github.io/game-hunter/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="İstek listem – Steam istek listendeki indirimler | Lootlog">
+<meta name="twitter:description" content="Steam profil linkini yapıştır: istek listendeki oyunlardan hangileri şu an indirimde, Türkiye&#x27;de en ucuz nerede ve kartından kaç TL çekilir.">
+<meta name="twitter:image" content="https://egesovuksu.github.io/game-hunter/og-image.jpg">
+<style>
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --text: #14171c; --muted: #5d6573;
+    --border: #e3e6eb; --accent: #2f6fed; --good: #12805c;
+    --tag: #162B6F; --brand-loot: #162B6F; --sub: #107c10;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1216; --surface: #181c22; --text: #e8eaee; --muted: #9aa3b1;
+      --border: #262c35; --accent: #6b9bff; --good: #3ccf91;
+      --tag: #1E3A8A; --brand-loot: #ffffff; --sub: #4cc24c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+  h3 { margin: 0; }
+  .cal-line { margin: 12px 0; font-size: 14px; }
+
+  .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 21px; letter-spacing: -0.02em;
+    text-decoration: none; white-space: nowrap; }
+  .brand-icon { display: block; flex: none; }
+  .brand-loot { color: var(--brand-loot); }
+  .brand-log { color: #25C485; }
+
+  .m-subs { margin-top: 6px; font-size: 13px; font-weight: 600; color: var(--sub); }
+  .m-subs:empty { display: none; }
+  .m-tr { margin-top: 6px; font-size: 13px; font-weight: 600; color: var(--sub); }
+  .m-tr small { font-weight: 400; }
+  .m-low { margin-top: 6px; font-size: 13px; color: var(--muted); white-space: pre-line; }
+  .m-low:empty { display: none; }
+  .o-cost { display: block; font-size: 12px; color: var(--muted); }
+  .how { margin-top: 10px; font-size: 13px; color: var(--muted); }
+  .how summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+  .how p { margin: 6px 0; }
+  dialog { width: min(560px, calc(100vw - 32px)); max-height: calc(100vh - 32px); padding: 0; border: 1px solid var(--border);
+    border-radius: 14px; background: var(--surface); color: var(--text); overflow: auto; }
+  dialog::backdrop { background: var(--overlay); }
+  .m-img { width: 100%; aspect-ratio: 400 / 187; object-fit: cover; display: block; background: var(--border); }
+  .m-body { padding: 16px; }
+  .m-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .m-head h3 { font-size: 18px; }
+  .close { border: 0; background: var(--border); color: var(--text); width: 32px; height: 32px; border-radius: 50%;
+    font-size: 18px; line-height: 1; cursor: pointer; flex: none; }
+  .offers { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .offer { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; }
+  .offer.best { border-color: var(--good); }
+  .o-shop { flex: 1; min-width: 0; font-weight: 600; }
+  .o-shop small { display: block; font-weight: 600; font-size: 12px; color: var(--good); }
+  .o-price { text-align: right; }
+  .o-price b { display: block; font-size: 16px; }
+  .o-price s, .o-price span { font-size: 12px; color: var(--muted); }
+  .go { flex: none; padding: 8px 12px; border-radius: 8px; background: var(--accent); color: #fff;
+    text-decoration: none; font-weight: 600; font-size: 13px; }
+  .m-soon { margin-top: 14px; padding: 12px; border-radius: 10px; border: 1px dashed var(--border);
+    color: var(--muted); font-size: 13px; }
+  .m-chart { margin-top: 14px; }
+  .c-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 10px; margin-bottom: 8px; }
+  .c-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .c-tabs button, .c-legend button { border: 1px solid var(--border); background: var(--surface); color: var(--text);
+    border-radius: 999px; padding: 5px 11px; font: inherit; font-size: 13px; cursor: pointer; }
+  .c-tabs button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .c-legend { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .c-legend button { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; font-size: 13px; }
+  .c-legend button i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); display: inline-block; }
+  .c-legend button[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
+  .c-plot { position: relative; }
+  .c-svg { display: block; max-width: 100%; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+  .c-svg text.ax { fill: var(--muted); font-size: 12px; }
+  .c-svg .grid { stroke: var(--border); stroke-width: 1; }
+  .c-svg .tick { stroke: var(--muted); stroke-width: 1; }
+  .c-svg .line { fill: none; stroke-width: 2.25; stroke-linejoin: round; }
+  .c-svg .lowline { stroke: var(--good); stroke-width: 1.5; stroke-dasharray: 5 4; }
+  .c-svg .lowdot { fill: var(--good); stroke: var(--surface); stroke-width: 2; }
+  .c-svg .lowbg { fill: var(--good); }
+  .c-svg .lowtxt { fill: #fff; font-size: 12px; font-weight: 700; }
+  .c-svg .guide { stroke: var(--muted); stroke-width: 1; opacity: .6; }
+  .c-svg .ring { fill: var(--surface); stroke-width: 2.5; }
+  .c-tip { position: absolute; z-index: 2; pointer-events: none; background: var(--surface); color: var(--text);
+    border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; font-size: 13px; min-width: 150px;
+    max-width: 100%; box-shadow: 0 6px 20px rgba(0,0,0,.28); white-space: nowrap; }
+  .c-tip .t-date { color: var(--muted); font-size: 12px; }
+  .c-tip .t-price { font-size: 17px; font-weight: 700; margin-top: 2px; }
+  .c-tip .t-sub { color: var(--muted); }
+  .c-tip .t-low { margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--border); color: var(--good); font-size: 12px; }
+  .c-tip .t-row { display: flex; align-items: center; gap: 6px; margin-top: 3px; }
+  .c-tip .t-row i { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+  .c-tip .t-row span { flex: 1; }
+  .c-tip .t-row em { font-style: normal; color: var(--muted); font-size: 12px; min-width: 62px; text-align: right; }
+  .c-key { display: flex; gap: 14px; margin-top: 4px; font-size: 12px; color: var(--muted); }
+  .c-key i { display: inline-block; width: 18px; height: 0; vertical-align: middle; margin-right: 5px; }
+  .c-key .k-line { border-top: 2.25px solid var(--accent); }
+  .c-key .k-dash { border-top: 1.5px dashed var(--good); }
+  .c-read { min-height: 18px; margin-top: 6px; font-size: 12px; color: var(--muted); }
+  .c-empty { color: var(--muted); padding: 14px 0; font-size: 13px; }
+  .m-note { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
+  .m-scores { margin-top: 6px; font-size: 13px; color: var(--muted); }
+  .m-site { margin-top: 6px; font-size: 14px; font-weight: 600; }
+  .m-site small { font-weight: 400; color: var(--muted); font-size: 12px; }
+  .offer { flex-wrap: wrap; }
+  .o-shop { flex: 1 1 100px; overflow-wrap: anywhere; }
+  .o-price { margin-left: auto; white-space: nowrap; }
+  @media (max-width: 480px) { .go { flex-basis: 100%; text-align: center; } }
+  .m-empty { color: var(--muted); padding: 10px 0; }
+
+
+  .game { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); margin: 20px 0 8px; }
+  @media (min-width: 820px) { .game { grid-template-columns: 420px minmax(0, 1fr); align-items: start; } }
+  .game .cover { width: 100%; aspect-ratio: 400 / 187; object-fit: cover; display: block; border-radius: 12px; background: var(--border); }
+  .game h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -0.01em; line-height: 1.2; }
+  .crumbs { font-size: 13px; color: var(--muted); margin-top: 18px; }
+  .crumbs a { color: var(--accent); text-decoration: none; }
+  .genres { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .genres span { border: 1px solid var(--border); border-radius: 999px; padding: 2px 10px; font-size: 12.5px; color: var(--muted); }
+  .best { margin-top: 12px; font-size: 14px; color: var(--muted); }
+  .best b { color: var(--good); font-size: 22px; }
+  .editions { margin: 22px 0 0; }
+  .editions h2 { margin: 0 0 8px; font-size: 18px; }
+  .editions ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .editions li a { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 10px 12px;
+    border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); text-decoration: none; }
+  .editions li a b { white-space: nowrap; }
+  .editions li.cheaper a { border-color: var(--good); }
+  .editions li small { display: block; color: var(--good); font-weight: 600; }
+  .m-pred { margin-top: 14px; padding: 12px; border-radius: 10px; border: 1px solid var(--border); font-size: 14px; }
+  .m-pred span { color: var(--muted); font-size: 12px; }
+  .m-chart[hidden] { display: none; }
+  .page-offers h2 { margin: 22px 0 0; font-size: 18px; }
+  footer { color: var(--muted); font-size: 13px; padding: 12px 0 40px; border-top: 1px solid var(--border); margin-top: 28px; }
+  footer p { margin: 6px 0; }
+  .topbar { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--border); }
+  .topbar .wrap { display: flex; align-items: center; gap: 20px; min-height: 56px; flex-wrap: wrap; }
+  nav { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+  .tab { padding: 8px 12px; border-radius: 8px; color: var(--muted); text-decoration: none;
+    font-weight: 600; font-size: 14px; white-space: nowrap; }
+  .tab.soon { cursor: default; opacity: .7; }
+  .tab em { font-style: normal; font-size: 11px; font-weight: 600; margin-left: 4px; padding: 1px 6px;
+    border-radius: 999px; background: var(--border); color: var(--muted); }
+
+
+  .wl-form { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 8px; }
+  .wl-form input { flex: 1 1 280px; min-width: 0; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); font: inherit; }
+  .wl-form button { padding: 10px 18px; border-radius: 10px; border: 0; background: var(--accent); color: #fff;
+    font: inherit; font-weight: 700; cursor: pointer; }
+  .wl-form button:disabled { opacity: .6; cursor: wait; }
+  .wl-forget { background: none; border: 0; padding: 0; color: var(--accent); font: inherit; font-size: 13px; cursor: pointer; }
+  .wl-status { margin: 16px 0; }
+  .wl-list { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 8px; }
+  .wl-item a { display: flex; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    padding: 10px; color: inherit; text-decoration: none; }
+  .wl-item a:hover { border-color: var(--accent); }
+  .wl-item img, .wl-noimg { width: 120px; height: 56px; object-fit: cover; border-radius: 6px; background: var(--border); flex: none; }
+  .wl-body { min-width: 0; flex: 1; }
+  .wl-title { margin: 0 0 4px; font-size: 15px; }
+  .wl-cut { background: var(--badge, #12805c); color: #fff; font-weight: 700; font-size: 12px; padding: 1px 6px;
+    border-radius: 6px; margin-right: 6px; }
+  .wl-price { font-weight: 800; font-size: 17px; white-space: nowrap; }
+  .wl-old { color: var(--muted); font-size: 13px; margin-left: 6px; white-space: nowrap; }
+  .wl-meta { color: var(--muted); font-size: 13px; margin-top: 2px; overflow-wrap: anywhere; }
+  .wl-low { color: var(--good); font-weight: 600; }
+  @media (max-width: 480px) { .wl-item img, .wl-noimg { width: 84px; height: 40px; } }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Lootlog"><svg class="brand-icon" viewBox="84 84 344 344" width="30" height="30" aria-hidden="true"><defs><mask id="tagHole"><rect x="0" y="0" width="512" height="512" fill="#fff"/><circle cx="256" cy="140" r="14" fill="#000"/></mask></defs><rect x="256" y="76" width="254" height="254" rx="36" transform="rotate(45 256 76)" fill="var(--tag)" mask="url(#tagHole)"/><path d="M204 196H236V228H268V260H300V292H316V324H204Z" fill="#25C485"/></svg><span class="brand-text"><span class="brand-loot">Loot</span><span class="brand-log">log</span></span></a>
+    <nav aria-label="Bölümler"><a class="tab" href="./">İndirimler</a><a class="tab" href="indirimler.html">Tüm indirimler</a><a class="tab" href="takvim.html">Satış takvimi</a><span class="tab soon" aria-disabled="true">En İyi Free-to-Play <em>Yakında</em></span><span class="tab soon" aria-disabled="true">Fiyat Tahmini <em>Yakında</em></span><span class="tab soon" aria-disabled="true">Topluluk <em>Yakında</em></span></nav>
+  </div>
+</div>
+<div class="wrap">
+  <h1>İstek listem</h1>
+  <p>Steam profil linkini yapıştır; istek listendeki hangi oyunlar şu an indirimde, görelim.</p>
+  <form class="wl-form" id="wl-form">
+    <input id="wl-input" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false"
+      placeholder="https://steamcommunity.com/id/kullaniciadi/" aria-label="Steam profil linki" maxlength="200">
+    <button type="submit">Göster</button>
+  </form>
+  <p class="m-note">Şifre veya giriş istemiyoruz; yalnız herkese açık listeler okunur. SteamID'n sadece bu tarayıcıda saklanır, veritabanımıza kaydedilmez; sonuç sunucu önbelleğinde en fazla 1 saat durur.
+    <button type="button" class="wl-forget" id="wl-forget" hidden>Profilimi unut</button></p>
+  <p class="wl-status" id="wl-status" role="status" aria-live="polite"></p>
+  <ul class="wl-list" id="wl-list"></ul>
+  <div id="wl-note" hidden>
+    <p class="m-note">Sitedeki listede olan oyunlarda tüm mağazalar karşılaştırılır; diğerlerinde yalnız Steam'in Türkiye fiyatına bakılır. Türkçe bilgisi Steam'in dil listesinden.</p>
+    <details class="how">
+      <summary>Kartından çekilecek tutarı nasıl hesaplıyoruz?</summary>
+      <p>Steam Türkiye'de oyunları <b>dolarla</b> satıyor; bankan dolar tutarını kendi kuruyla TL'ye çevirip
+      çoğu zaman bir "yurt dışı işlem komisyonu" ekliyor.</p>
+      <p>Hesap: <b>Steam'in dolar fiyatı × TCMB döviz satış kuru, üstüne %3</b>.
+      Kur: 51,0205 TL (07.12.2026 TCMB). %3, bankanın kur farkı ve komisyonu için
+      ortalama bir tahmin; bankaya, kart türüne (kredi/banka kartı) ve güne göre genelde
+      %1–%5 arasında değişir. Hafta sonu ve mesai dışında banka kuru daha yüksek olabilir.</p>
+      <p>Bu yüzden tutar yaklaşıktır; kesin tutar kart ekstrende görünür. "En ucuz" mağazayı seçerken Steam için bu tutarı kullanıyoruz.</p>
+    </details>
+  </div>
+  <p class="m-note" id="wl-igdb" hidden>Oyun süreleri: <a href="https://www.igdb.com" target="_blank" rel="noopener">IGDB.com</a></p>
+  <footer>
+    <p>Sadece resmi PC mağazaları. Fiyat verisi: IsThereAnyDeal ve Steam. Lootlog'un Valve veya Steam ile bir bağlantısı yoktur.</p>
+  </footer>
+</div>
+<script>
+const API = "https://game-hunter-api.netlify.app";
+const MONTHS = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
+
+(function () {
+  var KEY = "lootlog.steamid";
+  var form = document.getElementById("wl-form"), input = document.getElementById("wl-input");
+  var button = form.querySelector("button"), status = document.getElementById("wl-status");
+  var list = document.getElementById("wl-list"), forget = document.getElementById("wl-forget");
+  var busy = false, generation = 0; // "Profilimi unut" süren sorgunun sonucunu geçersiz kılar
+
+  // Tarayıcı depolaması kapalı olabilir (gizli pencere): sayfa yine çalışır
+  function load() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function save(v) { try { v ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch (e) {} }
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function tl(v) { return v.toLocaleString("tr-TR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " TL"; }
+  function tlRound(v) { return Math.round(v).toLocaleString("tr-TR") + " TL"; }
+
+  // Profil linki, /id/isim, 17 haneli SteamID veya yalnız kullanıcı adı
+  function parseProfile(text) {
+    text = text.trim();
+    var m = text.match(/steamcommunity\.com\/profiles\/(7656119\d{10})(?!\d)/i) || text.match(/^(7656119\d{10})$/);
+    if (m) return { id: m[1] };
+    m = text.match(/steamcommunity\.com\/id\/([A-Za-z0-9_-]{2,32})(?=[\/?#]|$)/i) || text.match(/^([A-Za-z0-9_-]{2,32})$/);
+    return m ? { vanity: m[1] } : null;
+  }
+
+  function lowText(g) {
+    if (!g.low_1y) return "";
+    if ((g.card_try || g.price) <= g.low_1y.price * 1.005) return '<span class="wl-low">⭐ Şu an son 1 yılın en düşüğünde</span>';
+    var d = new Date(g.low_1y.date + "T00:00:00");
+    return "Son 1 yılın en düşüğü: ≈ " + tlRound(g.low_1y.price) + " · " + MONTHS[d.getMonth()] + " " + d.getFullYear() + " · " + esc(g.low_1y.shop);
+  }
+
+  function card(g) {
+    var href = g.slug ? "oyun/" + encodeURIComponent(g.slug) + "/" : g.url;
+    var ext = g.slug ? "" : ' target="_blank" rel="noopener"';
+    var img = g.image ? '<img src="' + esc(g.image) + '" alt="" loading="lazy" width="120" height="56">' : '<span class="wl-noimg"></span>';
+    var extra = [];
+    if (g.tr) extra.push("🇹🇷 " + (g.tr === 2 ? "Türkçe seslendirme" : "Türkçe"));
+    if (g.ttb) extra.push("⏱ ≈ " + tl((g.card_try || g.price) / g.ttb.hours) + "/saat (~" + Math.round(g.ttb.hours) + " saat" + (g.ttb.count < 3 ? ", az veri" : "") + ")");
+    var low = lowText(g);
+    return '<li class="wl-item"><a href="' + esc(href) + '"' + ext + ">" + img + '<div class="wl-body">'
+      + '<h3 class="wl-title">' + esc(g.title) + "</h3>"
+      + "<div>" + (g.cut > 0 ? '<span class="wl-cut">-%' + g.cut + "</span>" : "")
+      + '<span class="wl-price">' + (g.approx ? "≈" : "") + tl(g.price) + "</span>"
+      + (g.cut > 0 ? '<s class="wl-old">' + tl(g.regular) + "</s>" : "") + "</div>"
+      + '<div class="wl-meta">' + esc(g.shop) + (g.card_try ? " · 💳 kartından ≈ " + tlRound(g.card_try) : "")
+      + (g.slug ? "" : " · yalnız Steam fiyatına bakıldı")
+      + (g.cut > 0 ? "" : " · en ucuz burada (başka mağazada -%" + g.sale + " indirim var)") + "</div>"
+      + (low ? '<div class="wl-meta">' + low + "</div>" : "")
+      + (extra.length ? '<div class="wl-meta">' + extra.join(" · ") + "</div>" : "")
+      + "</div></a></li>";
+  }
+
+  var MESSAGES = {
+    not_found: "Bu profil bulunamadı. Steam'de profiline girip adres çubuğundaki linki aynen yapıştır.",
+    private: "Profilin herkese açık değil. Steam → Profil → Profili düzenle → Gizlilik ayarları: “Profilim” ve “Oyun ayrıntıları” herkese açık olsun, sonra birkaç dakika bekleyip tekrar dene.",
+    empty: "İstek listen boş görünüyor. Boş değilse Steam gizlilik ayarlarında “Oyun ayrıntıları”nı herkese açık yap, sonra birkaç dakika bekleyip tekrar dene."
+  };
+
+  function show(data) {
+    if (data.status !== "ok") { status.textContent = MESSAGES[data.status] || MESSAGES.not_found; return; }
+    var head = data.games.length
+      ? "İstek listendeki " + data.total + " oyundan " + data.games.length + " tanesi şu an indirimde."
+      : "İstek listendeki " + data.total + " oyundan şu an indirimde olan yok.";
+    if (data.checked < data.total) head += " (" + data.checked + " oyuna bakılabildi.)";
+    status.textContent = head;
+    list.innerHTML = data.games.map(card).join("");
+    document.getElementById("wl-note").hidden = !data.games.length;
+    document.getElementById("wl-igdb").hidden = !data.games.some(function (g) { return g.ttb; });
+  }
+
+  function run(profile) {
+    if (busy) return;
+    busy = true; button.disabled = true; list.innerHTML = "";
+    var mine = ++generation;
+    document.getElementById("wl-note").hidden = true; document.getElementById("wl-igdb").hidden = true;
+    status.textContent = "İstek listen okunuyor… (uzun listelerde biraz sürebilir)";
+    var query = profile.id ? "id=" + profile.id : "vanity=" + encodeURIComponent(profile.vanity.toLowerCase());
+    fetch(API + "/api/wishlist?" + query)
+      .then(function (res) {
+        if (res.status === 429) throw new Error("limit");
+        if (!res.ok) throw new Error("failed");
+        return res.json();
+      })
+      .then(function (data) {
+        if (mine !== generation) return;
+        if (data.steamid) { save(data.steamid); forget.hidden = !load(); }
+        show(data);
+      })
+      .catch(function (err) {
+        if (mine !== generation) return;
+        status.textContent = err.message === "limit"
+          ? "Çok sık sorgu yapıldı. Bir dakika sonra tekrar dene."
+          : "İstek listesi şu an alınamıyor, biraz sonra tekrar dene.";
+      })
+      .finally(function () { if (mine === generation) { busy = false; button.disabled = false; } });
+  }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var profile = parseProfile(input.value);
+    if (!profile) { list.innerHTML = ""; status.textContent = "Bu bir Steam profil linki gibi görünmüyor. Örnek: https://steamcommunity.com/id/kullaniciadi/"; return; }
+    run(profile);
+  });
+  forget.addEventListener("click", function () {
+    generation++; busy = false; button.disabled = false;
+    save(null); forget.hidden = true; input.value = ""; list.innerHTML = ""; status.textContent = "Profilin bu tarayıcıdan silindi.";
+    document.getElementById("wl-note").hidden = true; document.getElementById("wl-igdb").hidden = true;
+  });
+
+  var saved = load();
+  if (saved && /^7656119\d{10}$/.test(saved)) {
+    input.value = "https://steamcommunity.com/profiles/" + saved + "/";
+    forget.hidden = false;
+    run({ id: saved });
+  }
+})();
+</script>
+</body>
+</html>

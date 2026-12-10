@@ -169,6 +169,10 @@
     font: inherit; font-weight: 700; cursor: pointer; }
   .wl-form button:disabled { opacity: .6; cursor: wait; }
   .wl-forget { background: none; border: 0; padding: 0; color: var(--accent); font: inherit; font-size: 13px; cursor: pointer; }
+  .wl-help { margin: 8px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .wl-help a { padding: 8px 14px; border-radius: 10px; border: 1px solid var(--accent); color: var(--accent);
+    font-weight: 700; font-size: 14px; text-decoration: none; }
+  .wl-help span { color: var(--muted); font-size: 13px; }
   .wl-status { margin: 16px 0; }
   .wl-list { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 8px; }
   .wl-item a { display: flex; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
@@ -201,6 +205,8 @@
       placeholder="https://steamcommunity.com/id/kullaniciadi/" aria-label="Steam profil linki" maxlength="200">
     <button type="submit">Göster</button>
   </form>
+  <p class="wl-help"><a href="https://steamcommunity.com/my/" target="_blank" rel="noopener noreferrer">Linkimi nasıl kopyalarım? ↗</a>
+    <span>Steam profilin açılır (giriş istenirse Steam'in kendi sayfasında yap). Adres çubuğundaki linki kopyalayıp buraya yapıştır.</span></p>
   <p class="m-note">Şifre veya giriş istemiyoruz; yalnız herkese açık listeler okunur. SteamID'n sadece bu tarayıcıda saklanır, veritabanımıza kaydedilmez; sonuç sunucu önbelleğinde en fazla 1 saat durur.
     <button type="button" class="wl-forget" id="wl-forget" hidden>Profilimi unut</button></p>
   <p class="wl-status" id="wl-status" role="status" aria-live="polite"></p>

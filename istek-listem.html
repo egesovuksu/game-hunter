@@ -199,14 +199,14 @@
 </div>
 <div class="wrap">
   <h1>İstek listem</h1>
-  <p>Steam profil linkini yapıştır; istek listendeki hangi oyunlar şu an indirimde, görelim.</p>
+  <p>Steam ID numaranı veya profil linkini yapıştır; istek listendeki hangi oyunlar şu an indirimde, görelim.</p>
   <form class="wl-form" id="wl-form">
     <input id="wl-input" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false"
-      placeholder="https://steamcommunity.com/id/kullaniciadi/" aria-label="Steam profil linki" maxlength="200">
+      placeholder="17 haneli Steam ID veya profil linki" aria-label="Steam ID veya profil linki" maxlength="200">
     <button type="submit">Göster</button>
   </form>
-  <p class="wl-help"><a href="https://steamcommunity.com/my/" target="_blank" rel="noopener noreferrer">Linkimi nasıl kopyalarım? ↗</a>
-    <span>Steam profilin açılır (giriş istenirse Steam'in kendi sayfasında yap). Adres çubuğundaki linki kopyalayıp buraya yapıştır.</span></p>
+  <p class="wl-help"><a href="https://store.steampowered.com/account/" target="_blank" rel="noopener noreferrer">Steam ID'mi nasıl bulurum? ↗</a>
+    <span>Steam hesap sayfan açılır (giriş istenirse Steam'in kendi sayfasında yap). Üstte yazan 17 haneli "Steam ID" numarasını kopyalayıp buraya yapıştır.</span></p>
   <p class="m-note">Şifre veya giriş istemiyoruz; yalnız herkese açık listeler okunur. SteamID'n sadece bu tarayıcıda saklanır, veritabanımıza kaydedilmez; sonuç sunucu önbelleğinde en fazla 1 saat durur.
     <button type="button" class="wl-forget" id="wl-forget" hidden>Profilimi unut</button></p>
   <p class="wl-status" id="wl-status" role="status" aria-live="polite"></p>
@@ -329,7 +329,9 @@ const MONTHS = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz"
         if (mine !== generation) return;
         status.textContent = err.message === "limit"
           ? "Çok sık sorgu yapıldı. Bir dakika sonra tekrar dene."
-          : "İstek listesi şu an alınamıyor, biraz sonra tekrar dene.";
+          : profile.vanity
+            ? "Steam şu an profil adından arama yapmamıza izin vermiyor. Yukarıdaki butonla 17 haneli Steam ID'ni kopyalayıp onu yapıştır."
+            : "İstek listesi şu an alınamıyor, biraz sonra tekrar dene.";
       })
       .finally(function () { if (mine === generation) { busy = false; button.disabled = false; } });
   }

@@ -212,7 +212,7 @@
   <p class="wl-status" id="wl-status" role="status" aria-live="polite"></p>
   <ul class="wl-list" id="wl-list"></ul>
   <div id="wl-note" hidden>
-    <p class="m-note">Sitedeki listede olan oyunlarda tüm mağazalar karşılaştırılır; diğerlerinde yalnız Steam'in Türkiye fiyatına bakılır. Türkçe bilgisi Steam'in dil listesinden.</p>
+    <p class="m-note">Fiyatlar resmi PC mağazalarında karşılaştırılır (Steam için kartından çekilecek tahmini tutar). 1 yılın en düşüğü ve TL/saat yalnız sitedeki listede olan oyunlarda var. Türkçe bilgisi Steam'in dil listesinden.</p>
     <details class="how">
       <summary>Kartından çekilecek tutarı nasıl hesaplıyoruz?</summary>
       <p>Steam Türkiye'de oyunları <b>dolarla</b> satıyor; bankan dolar tutarını kendi kuruyla TL'ye çevirip
@@ -282,8 +282,10 @@ const MONTHS = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz"
       + '<span class="wl-price">' + (g.approx ? "≈" : "") + tl(g.price) + "</span>"
       + (g.cut > 0 ? '<s class="wl-old">' + tl(g.regular) + "</s>" : "") + "</div>"
       + '<div class="wl-meta">' + esc(g.shop) + (g.card_try ? " · 💳 kartından ≈ " + tlRound(g.card_try) : "")
-      + (g.slug ? "" : " · yalnız Steam fiyatına bakıldı")
+      + (g.steam_only ? " · yalnız Steam fiyatına bakılabildi" : "")
       + (g.cut > 0 ? "" : " · en ucuz burada (başka mağazada -%" + g.sale + " indirim var)") + "</div>"
+      + (g.stores && g.stores.length > 1 ? '<div class="wl-meta">Karşılaştırma: ' + g.stores.map(function (s) { return esc(s[0]) + " " + tlRound(s[1]); }).join(" · ") + "</div>"
+        : g.stores && g.stores.length === 1 ? '<div class="wl-meta">Takip ettiğimiz mağazalardan yalnız burada satılıyor</div>' : "")
       + (low ? '<div class="wl-meta">' + low + "</div>" : "")
       + (extra.length ? '<div class="wl-meta">' + extra.join(" · ") + "</div>" : "")
       + "</div></a></li>";
